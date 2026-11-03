@@ -27,7 +27,7 @@ First author
 
 5. **Jia, T.**, Peng, Z.*, Yu, J., Piaggio, A. L., Zhang, S., & de Kreuk, M. K. (2024).  <u>Detecting the interaction between microparticles and biomass in biological wastewater treatment process with Deep Learning method</u>. Science of The Total Environment. [[PDF]](https://doi.org/10.1016/j.scitotenv.2024.175813)  [[Code]](https://github.com/TianlongJia/deep_pollutant) <br>
 
-6. **Jia, T.***, Vallendar, A., de Vries, R., Kapelan, Z., & Taormina, R. (2023). <u>Advancing Deep Learning-based Detection of Floating Litter using a Novel Open Dataset</u>. Frontiers In Water. [[PDF]](https://doi.org/10.3389/frwa.2023.1298465)  [[Code]](https://github.com/TianlongJia/deep_plastic) <br>
+6. **Jia, T.***, Vallendar, A., de Vries, R., Kapelan, Z., & Taormina, R. (2023). <u>Advancing Deep Learning-based Detection of Floating Litter using a Novel Open Dataset</u>. Frontiers in Water. [[PDF]](https://doi.org/10.3389/frwa.2023.1298465)  [[Code]](https://github.com/TianlongJia/deep_plastic) <br>
 
 7. **Jia, T.***, Kapelan, Z., de Vries, R., Vriend, P., Peereboom, E. C., Okkerman, I., & Taormina, R. (2023). <u>Deep learning for detecting macroplastic litter in water bodies: A review</u>. Water Research. [[PDF]](https://doi.org/10.1016/j.watres.2023.119632) <br>
 

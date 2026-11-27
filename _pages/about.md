@@ -91,7 +91,7 @@ Projects
 <div style="display:flex; align-items:center; margin-bottom:24px;">
   <div style="flex:1;">
     <p><strong>2013.09-2017.06</strong><br>
-    <strong>Bachelor of Engineering in Port & Waterway and Coastal Engineering</strong><br>
+    <strong>Bachelor of Engineering in Harbours, Water Channels and Coast Engineering</strong><br>
     Harbin Engineering University, China<br></p>
   </div>
   <div style="margin-left:20px;">

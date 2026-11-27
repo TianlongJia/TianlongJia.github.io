@@ -89,6 +89,27 @@ html[data-theme="dark"] {
     color: #eee;
   }
 
+  /* Navigation links */
+  .masthead .greedy-nav .visible-links a {
+    color: #f0f0f0 !important;
+  }
+
+  .masthead .greedy-nav .visible-links a:hover {
+    color: #70b7e8 !important;
+  }
+
+  /* Navigation background */
+  .masthead {
+    background-color: #1e1e1e;
+    border-bottom: 1px solid #444444;
+  }
+
+  /* Navigation toggle button */
+  .masthead .greedy-nav button {
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+  }
+
 }
 
 /* Theme toggle button */

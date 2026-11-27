@@ -105,3 +105,24 @@ html[data-theme="dark"] {
 .theme-toggle:hover {
   background-color: rgba(128, 128, 128, 0.15);
 }
+
+/* Ensure theme button remains visible */
+.theme-toggle-item {
+  display: flex !important;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.theme-toggle {
+  display: inline-block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  white-space: nowrap;
+  cursor: pointer;
+  padding: 5px 10px;
+  border: 1px solid #888;
+  border-radius: 5px;
+  background: transparent;
+  color: inherit;
+  font-size: 0.85em;
+}

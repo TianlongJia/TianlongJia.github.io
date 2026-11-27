@@ -1,0 +1,107 @@
+
+/* Dark mode */
+html[data-theme="dark"] {
+
+  body {
+    background-color: #121212;
+    color: #e0e0e0;
+  }
+
+  /* Main content */
+  .initial-content,
+  .page,
+  .archive,
+  .page__content {
+    background-color: #121212;
+    color: #e0e0e0;
+  }
+
+  /* Headings */
+  h1, h2, h3, h4, h5, h6 {
+    color: #f0f0f0;
+  }
+
+  /* Links */
+  a {
+    color: #70b7e8;
+  }
+
+  a:hover {
+    color: #a5d5f5;
+  }
+
+  /* Navigation */
+  .masthead {
+    background-color: #1e1e1e;
+    border-bottom-color: #444;
+  }
+
+  .masthead a {
+    color: #e0e0e0;
+  }
+
+  .masthead a:hover {
+    color: #70b7e8;
+  }
+
+  /* Sidebar */
+  .author__content,
+  .author__urls-wrapper {
+    color: #e0e0e0;
+  }
+
+  /* Footer */
+  .page__footer {
+    background-color: #1e1e1e;
+    color: #ccc;
+  }
+
+  /* Tables */
+  table {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+  }
+
+  th, td {
+    border-color: #444;
+  }
+
+  /* Code blocks */
+  pre, code {
+    background-color: #252525;
+    color: #e0e0e0;
+  }
+
+  /* Blockquotes */
+  blockquote {
+    color: #ccc;
+    border-left-color: #70b7e8;
+  }
+
+  /* Horizontal lines */
+  hr {
+    border-top-color: #444;
+  }
+
+  /* Buttons */
+  .btn {
+    background-color: #333;
+    color: #eee;
+  }
+
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  background: transparent;
+  border: 1px solid #888;
+  border-radius: 5px;
+  padding: 5px 10px;
+  font-size: 0.85em;
+  cursor: pointer;
+  color: inherit;
+}
+
+.theme-toggle:hover {
+  background-color: rgba(128, 128, 128, 0.15);
+}

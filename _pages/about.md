@@ -72,7 +72,7 @@ Projects
     Supervisor: Dr. Riccardo Taormina, Prof. Zoran Kapelan, and Rinze de Vries</p>
   </div>
   <div style="margin-left:20px;">
-    <img src="images/TUD.png" alt="photo" width="160" style="border-radius:8px;">
+    <img src="images/TUD.jpg" alt="photo" width="160" style="border-radius:8px;">
   </div>
 </div>
 

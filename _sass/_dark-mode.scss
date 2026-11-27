@@ -161,3 +161,26 @@ html[data-theme="dark"] .highlight_box {
   background-color: #26384d;
   color: #f0f0f0;
 }
+
+/* Force dark navigation background */
+html[data-theme="dark"] .masthead,
+html[data-theme="dark"] .masthead__inner-wrap,
+html[data-theme="dark"] .greedy-nav {
+    background-color: #1e1e1e !important;
+}
+
+/* Navigation text */
+html[data-theme="dark"] .greedy-nav a {
+    color: #f0f0f0 !important;
+}
+
+/* Navigation hover */
+html[data-theme="dark"] .greedy-nav a:hover {
+    color: #70b7e8 !important;
+}
+
+/* Navigation mobile menu button */
+html[data-theme="dark"] .greedy-nav button {
+    background-color: #1e1e1e !important;
+    color: #f0f0f0 !important;
+}

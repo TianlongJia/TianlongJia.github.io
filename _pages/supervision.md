@@ -6,7 +6,7 @@ author_profile: true
 ---
 {% include base_path %}
 
-<div style="background-color:#e6f0ff; padding:15px; border-radius:8px;">
+<div class="highlight_box">
 <b>If you are a master student/intern hunting at KIT for a topic about AI in hydrology, water management or environment monitoring, I am glad to have a discussion/talk with you about a potential idea.</b>
 </div>
 

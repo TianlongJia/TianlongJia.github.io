@@ -126,3 +126,17 @@ html[data-theme="dark"] {
   color: inherit;
   font-size: 0.85em;
 }
+
+/* highlight box - Light mode */
+.highlight_box {
+  background-color: #e6f0ff;
+  color: #333333;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* highlight box - Dark mode */
+html[data-theme="dark"] .highlight_box {
+  background-color: #26384d;
+  color: #f0f0f0;
+}

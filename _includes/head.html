@@ -16,10 +16,14 @@
 </script>
 
 <!-- For all browsers -->
- <script>
+<script>
   (function () {
-    const savedTheme = localStorage.getItem("theme");
-    document.documentElement.dataset.theme = savedTheme || "light";
+    try {
+      const savedTheme = localStorage.getItem("theme") || "light";
+      document.documentElement.dataset.theme = savedTheme;
+    } catch (e) {
+      document.documentElement.dataset.theme = "light";
+    }
   })();
 </script>
 <link rel="stylesheet" href="{{ base_path }}/assets/css/main.css">

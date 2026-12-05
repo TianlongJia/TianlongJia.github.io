@@ -53,6 +53,7 @@ Projects
     <strong>Postdoctoral researcher</strong><br>
     Information-based Hydrology group, Institute of Water and Environment<br>
     Karlsruhe Institute of Technology (KIT), Germany<br>
+    </p>
   </div>
   <div style="margin-left:22px;">
     <img src="images/KIT.jpg" alt="photo" width="160" style="border-radius:8px;">
@@ -68,6 +69,7 @@ Projects
     <strong>Doctor in Artificial Intelligence and Environment monitoring</strong><br>
     Delft University of Technology, the Netherlands<br>
     AidroLab, AI for sustainable water management<br>
+    </p>
   </div>
   <div style="margin-left:20px;">
     <img src="images/TUD.jpg" alt="photo" width="160" style="border-radius:8px;">
@@ -79,6 +81,7 @@ Projects
     <p><strong>2017.09-2020.06</strong><br>
     <strong>Master of Engineering in Optimal Operation of Hydropower Reservoirs</strong><br>
     Huazhong University of Science and Technology, China<br>
+    Supervisor: Prof. Jianzhong Zhou, Prof. Dong Yan, and Prof. Hui Qin</p>
   </div>
   <div style="margin-left:20px;">
     <img src="images/HUST.png" alt="photo" width="160" style="border-radius:8px;">

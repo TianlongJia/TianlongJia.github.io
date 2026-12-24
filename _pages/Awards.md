@@ -17,7 +17,7 @@ author_profile: true
 
 # Acedemic fundings
 - 2026&emsp;**[DAAD-Kyoto University Partnership Programme towards SDGs](https://www.research.kyoto-u.ac.jp/app/uploads/sites/2/2026/06/Kyoto-DAAD_Guideline_2027_EN.pdf)**<br>
-&emsp;&emsp;&emsp;Funded by the Federal Ministry of Research, Technology and Space (BMFTR) 
+&emsp;&emsp;&emsp;Funded by the Federal Ministry of Research, Technology and Space (BMFTR)
 - 2024&emsp;**[Lamminga funding](https://lammingafonds.nl/)**
 
 # Scholarship

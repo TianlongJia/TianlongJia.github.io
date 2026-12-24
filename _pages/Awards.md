@@ -13,11 +13,11 @@ author_profile: true
 - 2026&emsp;Chunhui Awards for Outstanding Innovation and Entrepreneurship
 - 2026&emsp;Poster Award for the “Most Innovative Study”, at [Hydrology Day 2026](https://www.uni-kassel.de/tagung-konferenz/tag-der-hydrologie-2026.html) (co-author)
 - 2025&emsp;Editor’s Choice Article in *Water*. [[Paper]](https://doi.org/10.3390/w17223316)
-- 2019&emsp;Merit Student in Huazhong University of Science and Technology (top 15%)
+- 2019&emsp;Merit Student at Huazhong University of Science and Technology (top 15%)
 
 # Acedemic fundings
 - 2026&emsp;**[DAAD-Kyoto University Partnership Programme towards SDGs](https://www.research.kyoto-u.ac.jp/app/uploads/sites/2/2026/06/Kyoto-DAAD_Guideline_2027_EN.pdf)**<br>
-&emsp;&emsp;&emsp;Funded by the Federal Ministry of Research, Technology and Space (BMFTR).   
+&emsp;&emsp;&emsp;Funded by the Federal Ministry of Research, Technology and Space (BMFTR) 
 - 2024&emsp;**[Lamminga funding](https://lammingafonds.nl/)**
 
 # Scholarship

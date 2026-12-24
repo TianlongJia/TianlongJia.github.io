@@ -16,8 +16,9 @@ author_profile: true
 - 2019&thinsp;&nbsp;&nbsp;&emsp;&emsp;&emsp;Merit Student in Huazhong University of Science and Technology (top 15%)
 
 # Acedemic fundings
-- 2026&thinsp;&nbsp;&emsp;&emsp;&emsp;**[DAAD-Kyoto University Partnership Programme towards SDGs](https://www.research.kyoto-u.ac.jp/app/uploads/sites/2/2026/06/Kyoto-DAAD_Guideline_2027_EN.pdf)**, Funding source (German side): the Federal Ministry of Research, Technology and Space (BMFTR) through the Programmes for Project-Related Personal Exchanges (PPP).   
-- 2024&thinsp;&nbsp;&nbsp;&emsp;&emsp;&emsp;**[Lamminga funding](https://lammingafonds.nl/)**, Funding source:
+- 2026&thinsp;&nbsp;&emsp;&emsp;&emsp;**[DAAD-Kyoto University Partnership Programme towards SDGs](https://www.research.kyoto-u.ac.jp/app/uploads/sites/2/2026/06/Kyoto-DAAD_Guideline_2027_EN.pdf)**<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Funding source (German side): the Federal Ministry of Research, Technology and Space (BMFTR) through the Programmes for Project-Related Personal Exchanges (PPP).   
+- 2024&thinsp;&nbsp;&nbsp;&emsp;&emsp;&emsp;**[Lamminga funding](https://lammingafonds.nl/)**
 
 # Scholarship
 - 2019&thinsp;&nbsp;&nbsp;&emsp;&emsp;&emsp;**Chinese Scholarship Council (CSC)** (€64,800)

@@ -14,7 +14,7 @@ Jia, T. (2025). <u>Deep learning-based Methods for Detecting and Quantifying flo
 You can also find my papers in [my Google Scholar](https://scholar.google.com.hk/citations?user=3L04RecAAAAJ&hl=zh-CN).
 
 <h2 style="font-size: 1.2em; margin-top: 0.4em; margin-bottom: 0.4em; text-indent: 1em; font-style: italic;">
-First author
+First author & corresponding author
 </h2>
 
 1. **Jia, T.\***, Chen, G.\*, Li, Y., Chang, X., & Ehret, U. (2026). <u>Streamflow prediction in data-scarce regions with semi-supervised deep learning</u>. EGUsphere. [[Preprint]](https://doi.org/10.5194/egusphere-2026-1637) <br>

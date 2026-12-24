@@ -17,7 +17,7 @@ author_profile: true
 PhD Thesis (Co-supervisor)
 </h2>
 - Xinyu Chang: <u>AI-based streamflow prediction</u> (2025.06-2026.03)
-- Xiaole Xu: <u>AI-based streamflow prediction and precipitation forecast correction</u> 
+- Xiaole Xu: <u>AI-based streamflow prediction and precipitation forecast correction</u>. Publish: [[Paper 1]](https://doi.org/10.1016/j.ejrh.2026.104355)
 
 <h2 style="font-size: 1.2em; margin-top: 0.4em; margin-bottom: 0.4em; text-indent: 1em; font-style: italic;">
 Master Thesis (Main supervisor)
